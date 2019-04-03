@@ -9,7 +9,7 @@ Aplikacja mobilna z grami logicznymi - system, którego częścią będzie ten p
 Oczekiwane jest dostarczenie jednej ciekawej gry logicznej oraz przeniesienie ze starszej wersji systemu do nowszej jednej już zaimplementowanej gry. Gry mają być krótkie, niezbyt skomplikowane, a jednocześnie potrafiące zaciekawić. Celem jest napisanie najciekawszej gry, docenianej przez użytkowników.
 
 ## 3. Opis użytkownika i zewnętrznych podsystemów
-Użytkownikami aplikacji mobilnej będą osoby w wieku od 14 do 30 lat. Projekt będzie częścią aplikacji mobilnej.
+Użytkownikami aplikacji mobilnej będą osoby w wieku od 6 do 99 lat. Projekt będzie częścią aplikacji mobilnej.
  
 ## 4. Opis produktu
 Poniżej kilka propozycji gier:
