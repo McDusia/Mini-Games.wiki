@@ -25,15 +25,15 @@ Zapałki - ułożone jakieś równanie i trzeba przestawić jedną zapałkę, ż
 ## 5. Wybrane gry
 ### 5.1 Gra Simon
 link: https://github.com/Kaelinator/AGAD/tree/master/Simon
-a) wyniki 0 - 1:
+* wyniki 0 - 1:
 powyżej 10 poziomu - 1 pkt
 za każdy zaliczony poziom - 0.1
-b) planowanie zmian w scenariusz/grafice
+* planowanie zmian w scenariusz/grafice
 dodać dźwięki, rozważyć czy zmienić żeby się na chwilę pomniejszało kółko, poziomy trudności - 3 lub 4 kółka, różna długość trwania dźwięku/naciśnięcia
-c) instrukcja: 
+* instrukcja: 
 Powtórz za komputerem. Jeśli jakieś kółko jest dłużej powiększone
 to znaczy, że komputer kilka razy je powiększył, wybierz zatem je tyle samo razy co komputer.
-d) zmiany jakie musza być w integracji z serwerem:
+* zmiany jakie musza być w integracji z serwerem:
 dodać plik config:
 GET /{game}/config
 Response: 200 OK
@@ -57,26 +57,26 @@ Body:
 }
 
 ## 5.2 Gra Namioty
-a) wyniki:
+* wyniki:
 mniej niż 3 min - 1 pkt
 do 5 min - 0.8 pkt
 więcej niż 5 min, ale ukończone - 0.5 pkt
 poziomy: prosty, trudny
-b) bierzemy tylko plansze 8x8, dodać liczenie czasu, ale ukryte, nie wyświetlać czasu, zmienić drzewka na ładniejsze, ładniejszy odcień zielonego, dodać napis że gra wygrana
-c) instrukcja: Rozbij przy każdym drzewie namiot/ Pamiętaj aby ilość namiotów w wierszu i w kolumnie była zgodna z liczbą zapisaną przy wierszu/kolumnie. Namioty nie mogą się stykać ani bokami ani rogami.
-d) zmiany w integracji:
+* bierzemy tylko plansze 8x8, dodać liczenie czasu, ale ukryte, nie wyświetlać czasu, zmienić drzewka na ładniejsze, ładniejszy odcień zielonego, dodać napis że gra wygrana
+* instrukcja: Rozbij przy każdym drzewie namiot/ Pamiętaj aby ilość namiotów w wierszu i w kolumnie była zgodna z liczbą zapisaną przy wierszu/kolumnie. Namioty nie mogą się stykać ani bokami ani rogami.
+* zmiany w integracji:
 dodać plik config:
 patrz punkt 5.1 d
 
 ## 5.3 Gra Mapa
-a) wyniki
+* wyniki
 mniej niż 3 min - 1 pkt
 do 5 min - 0.8 pkt
 więcej niż 5 min - 0.5 pkt
 4 poziomy trudności
-b) bierzemy tylko plansze 20x15, 30 regionów, inne kolory, zlikwidować szare tło, rozważyć czy nie zmienić wybierania kolorów na paletę kolorów u góry i wybranie koloru po kliknięciu na ten kolor
-c) Instrukcja: Pokoloruj mapę tak, aby żadne sąsiadujące działki nie były tego samego koloru.
-d) Zmiany:
+* bierzemy tylko plansze 20x15, 30 regionów, inne kolory, zlikwidować szare tło, rozważyć czy nie zmienić wybierania kolorów na paletę kolorów u góry i wybranie koloru po kliknięciu na ten kolor
+* Instrukcja: Pokoloruj mapę tak, aby żadne sąsiadujące działki nie były tego samego koloru.
+* Zmiany:
 plik config, zakończenie gry po wygranej, dodanie REST api
 Patrz punkt 5.1 d
 ## 6. Wymagania funkcjonalne i ich priorytety
