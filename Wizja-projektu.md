@@ -58,9 +58,9 @@ Body:
 
 ## 5.2 Gra Namioty
 * wyniki:
-mniej niż 3 min - 1 pkt
-do 5 min - 0.8 pkt
-więcej niż 5 min, ale ukończone - 0.5 pkt
+mniej niż 0.5 min - 1 pkt
+do 2 min - 0.8 pkt
+więcej niż 2 min, ale ukończone - 0.5 pkt
 poziomy: prosty, trudny
 * bierzemy tylko plansze 8x8, dodać liczenie czasu, ale ukryte, nie wyświetlać czasu, zmienić drzewka na ładniejsze, ładniejszy odcień zielonego, dodać napis że gra wygrana
 * instrukcja: Rozbij przy każdym drzewie namiot/ Pamiętaj aby ilość namiotów w wierszu i w kolumnie była zgodna z liczbą zapisaną przy wierszu/kolumnie. Namioty nie mogą się stykać ani bokami ani rogami.
@@ -70,9 +70,9 @@ patrz punkt 5.1 d
 
 ## 5.3 Gra Mapa
 * wyniki
-mniej niż 3 min - 1 pkt
-do 5 min - 0.8 pkt
-więcej niż 5 min - 0.5 pkt
+mniej niż 1 min - 1 pkt
+do 2 min - 0.8 pkt
+więcej niż 2 min - 0.5 pkt
 4 poziomy trudności
 * bierzemy tylko plansze 20x15, 30 regionów, inne kolory, zlikwidować szare tło, rozważyć czy nie zmienić wybierania kolorów na paletę kolorów u góry i wybranie koloru po kliknięciu na ten kolor
 * Instrukcja: Pokoloruj mapę tak, aby żadne sąsiadujące działki nie były tego samego koloru.
