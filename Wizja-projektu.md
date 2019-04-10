@@ -29,7 +29,7 @@ link: https://github.com/Kaelinator/AGAD/tree/master/Simon
 powyżej 10 poziomu - 1 pkt
 za każdy zaliczony poziom - 0.1
 * planowanie zmian w scenariusz/grafice
-dodać dźwięki, rozważyć czy zmienić żeby się na chwilę pomniejszało kółko, poziomy trudności - 3 lub 4 kółka, różna długość trwania dźwięku/naciśnięcia
+dodać dźwięki, rozważyć czy zmienić żeby się na chwilę pomniejszało kółko, poziomy trudności - 3 lub 4 kółka, różna długość trwania dźwięku/naciśnięcia, tło białe
 * instrukcja: 
 Powtórz za komputerem. Jeśli jakieś kółko jest dłużej powiększone
 to znaczy, że komputer kilka razy je powiększył, wybierz zatem je tyle samo razy co komputer.
