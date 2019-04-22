@@ -10,29 +10,17 @@ Oczekiwane jest dostarczenie jednej ciekawej gry logicznej oraz przeniesienie ze
 
 ## 3. Opis użytkownika i zewnętrznych podsystemów
 Użytkownikami aplikacji mobilnej będą osoby w wieku od 6 do 99 lat. Projekt będzie częścią aplikacji mobilnej.
- 
-## 4. Opis produktu
-Poniżej kilka propozycji gier:
-### 4.1 Gra 1
-"Przeszukiwanie grafu wszerz i w głąb" -  na początku krótka instrukcja wyjaśniająca jak działa przeglądanie wszerz, jest rysowany graf i zaznaczany na czerwono wierzchołek startowy, użytkownik ma za zadanie klikać na kolejne wierzchołki, które będą kolejno kolorowane (przeglądane) zgodnie z algorytmem BFS lub DFS, liczy się czas, po błędnej odpowiedzi 0 pkt.
-### 4.2 Gra 2
-"Zabłocone miasto" - dużo domków połączonych ścieżkami zabłoconymi, trzeba sprawić aby każdy do każdego mógł dotrzeć i tak aby koszt wybudowania drogi łączącej całe miasto był jak najmniejszy (bo burmistrz nie chce dużo płacić) - czyli minimalne drzewo rozpinające w grafie, ścieżki są podzielone na kawałki, skąd wiemy jaką ma długość dana lub są dopisane wagi na ścieżkach
-### 4.3 Gra 3
-Szyfrowanie - kod Huffmana, za każdym razem lista, która literka na co się koduje np A "..-" B "-." i potem jakieś słowo do odkodowania albo zakodowania, albo inny szyfry, albo mieszanie różnych szyfrów np jeszcze Gaderypoluki albo szyfr Cezara
-### 4.4 Gra 4
-Zapałki - ułożone jakieś równanie i trzeba przestawić jedną zapałkę, żeby równanie było prawdziwe
 
-## 5. Wybrane gry
-### 5.1 Gra Simon
-link: https://github.com/Kaelinator/AGAD/tree/master/Simon
-* wyniki 0 - 1:
-powyżej 10 poziomu - 1 pkt
-za każdy zaliczony poziom - 0.1
-* planowanie zmian w scenariusz/grafice
-dodać dźwięki, rozważyć czy zmienić żeby się na chwilę pomniejszało kółko, poziomy trudności - 3 lub 4 kółka, różna długość trwania dźwięku/naciśnięcia, tło białe
-* instrukcja: 
-Powtórz za komputerem. Jeśli jakieś kółko jest dłużej powiększone
-to znaczy, że komputer kilka razy je powiększył, wybierz zatem je tyle samo razy co komputer.
+## 4. Wybrane gry
+
+## 4.1 Gra Namioty
+* wyniki:
+mniej niż 0.5 min - 1 pkt
+do 2 min - 0.8 pkt
+więcej niż 2 min, ale ukończone - 0.5 pkt
+poziomy: prosty, trudny
+* bierzemy tylko plansze 8x8, dodać liczenie czasu, ale ukryte, nie wyświetlać czasu, zmienić drzewka na ładniejsze, ładniejszy odcień zielonego, dodać napis że gra wygrana
+* instrukcja: Rozbij przy każdym drzewie namiot/ Pamiętaj aby ilość namiotów w wierszu i w kolumnie była zgodna z liczbą zapisaną przy wierszu/kolumnie. Namioty nie mogą się stykać ani bokami ani rogami.
 * zmiany jakie musza być w integracji z serwerem:
 dodać plik config:
 GET /{game}/config
@@ -56,35 +44,30 @@ Body:
     "age": "$integer"
 }
 
-## 5.2 Gra Namioty
-* wyniki:
-mniej niż 0.5 min - 1 pkt
-do 2 min - 0.8 pkt
-więcej niż 2 min, ale ukończone - 0.5 pkt
-poziomy: prosty, trudny
-* bierzemy tylko plansze 8x8, dodać liczenie czasu, ale ukryte, nie wyświetlać czasu, zmienić drzewka na ładniejsze, ładniejszy odcień zielonego, dodać napis że gra wygrana
-* instrukcja: Rozbij przy każdym drzewie namiot/ Pamiętaj aby ilość namiotów w wierszu i w kolumnie była zgodna z liczbą zapisaną przy wierszu/kolumnie. Namioty nie mogą się stykać ani bokami ani rogami.
-* zmiany w integracji:
-dodać plik config:
-patrz punkt 5.1 d
-
-## 5.3 Gra Inertia - bezwładność
+## 4.2 Gra Inertia - bezwładność
 Instrukcja: Celem gry jest zdobycie wszystkich diamentów, ale jednocześnie nie wpadnięcie na bombę. Można się poruszać w lewo, prawo, w górę, w dół i po skosie. Na miejscach oznaczonych kółkiem i na ścianach piłka się zatrzymuje.
 * wyniki
 1 punkt za każdą wygraną grę i 0 pkt za przegraną ???
 3 poziomy trudności
 * bierzemy plansze 10x8 i mniejsze
 
-* Zmiany:
-plik config, zakończenie gry po wygranej, dodanie REST api
-Patrz punkt 5.1 d
-## 6. Wymagania funkcjonalne i ich priorytety
+* Zmiany w grze:
+- wyrzucenie napisów na dole strony
+- usunięcie wyboru poziomu trudności i przeniesienie tego ustawienia do innego miejsca. 
+- usunięcie wyboru typu gry zupełnie. Możliwość wyboru poziomu trudności i tam możliwości ustawienia planszy 10x8 (obecnie najmniejsza) oraz jeszcze mniejszych (teraz dostępne po wybraniu Type... -> Custom) jako łatwiejsze. Większe plansze są niewygodne do grania na komórce.
+- podmiana wyglądu przycisków: New game, Restart game, Undo move, Redo move, Solve game - albo dodanie ikonek, albo jeśli będą jednoznaczne to zamiana na ikonki, usunięcie napisów, aby dodać trochę nowoczesności tej grze
+ostylowanie napisu po wygraniu/przegraniu gry
+- zmiana diamentów i wyglądu bomby
+- plik config, zakończenie gry po wygranej, dodanie REST api
+Patrz punkt 4.1 d
+
+## 5. Wymagania funkcjonalne i ich priorytety
 (po wyborze gry należy dopisać resztę wymagań)
 * zakończenie gry, gdy gracz popełni błąd i gdy rozwiąże całe zadanie poprawnie
 * po zakończeniu gry informacja o tym, ile punktów się zdobyło
 * na początku gry wyświetla się krótka instrukcja gry
 
-## 7. Wymagania niefunkcjonalne
+## 6. Wymagania niefunkcjonalne
 * interfejs komponentu zgodny z wymaganiami serwera
 * gra z białym tłem i kolorowymi elementami
 * gra powinna działać zarówno na komputerze jak i na telefonie
