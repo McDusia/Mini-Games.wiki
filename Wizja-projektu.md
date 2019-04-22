@@ -68,14 +68,13 @@ poziomy: prosty, trudny
 dodać plik config:
 patrz punkt 5.1 d
 
-## 5.3 Gra Mapa
+## 5.3 Gra Inertia - bezwładność
+Instrukcja: Celem gry jest zdobycie wszystkich diamentów, ale jednocześnie nie wpadnięcie na bombę. Można się poruszać w lewo, prawo, w górę, w dół i po skosie. Na miejscach oznaczonych kółkiem i na ścianach piłka się zatrzymuje.
 * wyniki
-mniej niż 1 min - 1 pkt
-do 2 min - 0.8 pkt
-więcej niż 2 min - 0.5 pkt
-4 poziomy trudności
-* bierzemy tylko plansze 20x15, 30 regionów, inne kolory, zlikwidować szare tło, rozważyć czy nie zmienić wybierania kolorów na paletę kolorów u góry i wybranie koloru po kliknięciu na ten kolor
-* Instrukcja: Pokoloruj mapę tak, aby żadne sąsiadujące działki nie były tego samego koloru.
+1 punkt za każdą wygraną grę i 0 pkt za przegraną ???
+3 poziomy trudności
+* bierzemy plansze 10x8 i mniejsze
+
 * Zmiany:
 plik config, zakończenie gry po wygranej, dodanie REST api
 Patrz punkt 5.1 d
