@@ -15,7 +15,7 @@ Użytkownikami aplikacji mobilnej będą osoby w wieku od 6 do 99 lat. Projekt b
 
 ## 4.1 Gra Namioty
 * wyniki:
-mniej niż 0.5 min - 1 pkt
+mniej niż 1 min - 1 pkt
 do 2 min - 0.8 pkt
 więcej niż 2 min, ale ukończone - 0.5 pkt
 poziomy: prosty, trudny
