@@ -16,8 +16,8 @@ Użytkownikami aplikacji mobilnej będą osoby w wieku od 6 do 99 lat. Projekt b
 ## 4.1 Gra Namioty
 * wyniki:
 mniej niż 1 min - 1 pkt
-do 2 min - 0.8 pkt
-więcej niż 2 min, ale ukończone - 0.5 pkt
+więcej niż 5 min, ale ukończona gra - 0.1 pkt
+w przedziale od [1 min, 5 min] - funkcja liniowa f(time[ms]) = -0.00000375 * time + 0.999775, która dla time = 60 000 ms = 1 min przyjmuje wartość 1, a dla time = 300 000 ms = 5 min przyjmuje wartość 0.1 
 poziomy: prosty, trudny
 * bierzemy tylko plansze 8x8, dodać liczenie czasu, ale ukryte, nie wyświetlać czasu, zmienić drzewka na ładniejsze, ładniejszy odcień zielonego, dodać napis że gra wygrana
 * instrukcja: Rozbij przy każdym drzewie namiot/ Pamiętaj aby ilość namiotów w wierszu i w kolumnie była zgodna z liczbą zapisaną przy wierszu/kolumnie. Namioty nie mogą się stykać ani bokami ani rogami.
